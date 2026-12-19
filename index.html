@@ -4,8 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#060913" id="metaTheme">
-<meta name="description" content="PIXEL ARCADE — 스네이크, 벽돌깨기, 테트로 블록, 2048 네온을 한 곳에서 즐기는 모바일 레트로 아케이드 4종 합본">
+<meta name="description" content="PIXEL ARCADE — 스네이크, 벽돌깨기, 테트로 블록, 2048 네온을 한 곳에서 즐기는 모바일 레트로 아케이드 4종 합본. 설치 없이 브라우저에서 바로 하는 무료 미니게임.">
+<meta name="keywords" content="레트로 게임, 아케이드, 스네이크, 뱀 게임, 벽돌깨기, 테트리스, 테트로 블록, 2048, 2048 네온, 픽셀 아케이드, PIXEL ARCADE, 모바일 게임, 무료 게임, 웹게임, 미니게임">
 <title>PIXEL ARCADE — 레트로 아케이드 4종</title>
+<link rel="canonical" href="https://j41945732-a11y.github.io/retro-arcade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GSEOG LAB">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="PIXEL ARCADE — 레트로 아케이드 4종">
+<meta property="og:description" content="스네이크·벽돌깨기·테트로 블록·2048 네온을 한 곳에서. 설치 없이 모바일 브라우저에서 바로 하는 무료 레트로 아케이드.">
+<meta property="og:url" content="https://j41945732-a11y.github.io/retro-arcade/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PIXEL ARCADE — 레트로 아케이드 4종">
+<meta name="twitter:description" content="스네이크·벽돌깨기·테트로 블록·2048 네온. 모바일 브라우저에서 바로 하는 무료 레트로 미니게임 4종.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23050914'/%3E%3Cpath fill='%2300e5ff' d='M2 1h1v1H2zM5 1h1v1H5zM1 2h6v1H1zM1 3h2v1H1zM5 3h2v1H5zM1 4h6v1H1zM1 5h1v1H1zM3 5h2v1H3zM6 5h1v1H6zM1 6h1v1H1zM6 6h1v1H6zM3 6h2v1H3z'/%3E%3C/svg%3E">
 <style>
 /* ============ THEMES ============ */
@@ -176,6 +187,15 @@ button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; 
 }
 .ad-slot b { font-size: 12px; color: var(--accent); letter-spacing: .24em; }
 .ad-slot span { font-size: 9px; }
+
+.hub-link {
+  flex: 0 0 auto; align-self: center; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 38px; padding: 8px 16px; border-radius: 999px;
+  background: var(--panel); border: 2px solid var(--border); color: var(--ink);
+  font-size: 11px; font-weight: 800; letter-spacing: .04em; text-decoration: none;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+.hub-link:hover, .hub-link:focus-visible { border-color: var(--accent); color: var(--accent); }
 
 /* ============ GAME SCREEN ============ */
 #screen-game { padding: 7px 12px 8px; gap: 7px; }
@@ -385,6 +405,7 @@ button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; 
       </div>
 
       <div class="ad-slot" data-testid="ad-slot"><b>AD SLOT</b><span>광고 배너 자리 · 320×50</span></div>
+      <a class="hub-link" href="https://j41945732-a11y.github.io/" data-testid="hub-link">← 전체 앱·게임 허브</a>
     </section>
 
     <!-- ================= GAME ================= -->

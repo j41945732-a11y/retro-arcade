@@ -1,0 +1,6 @@
+{
+  "name": "PIXEL ARCADE",
+  "version": "1.0.0",
+  "updated": "2026-12-20",
+  "games": ["snake", "breaker", "tetris", "g2048"]
+}
